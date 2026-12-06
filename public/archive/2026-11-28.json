@@ -1,0 +1,206 @@
+{
+ "date": "2026-11-28",
+ "records": [
+  {
+   "id": "recF7L9IRQYygYHcm",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYXpmLS1vbkF6ZV9ZNmNyaUpnUGVQTGx6RHRFSXNGX0NhWGhxQ0tET29xdFhjSi15VWloX1lscXVRZ3dKM0g2MVBwU3ppVkVKNE1KWmhNZDV2Y2dwUWt4MTV3YzBGdUhRYTBDVjg4cEgxam9yX3F2OGpIMXJNV2V1amg5bU43MzFoUFlKNFV1OUFUZDRfUnVhank3V2VVRHQ0?oc=5",
+    "Headline": "China Industrial Profits Post Best Run in Five Months, but Recovery Stays Lopsided",
+    "Is Lead": true,
+    "Read Time": "4 min",
+    "Time": "06:00",
+    "Date": "2026-11-28",
+    "Category": "Policy",
+    "Source EN": "Reuters",
+    "Slot": 1,
+    "Tag": "DATA RELEASE",
+    "Source ZH": "路透社",
+    "Body": "Chinese industrial profits grew at their fastest pace in five months, Reuters reported, giving Beijing a welcome data point as it tries to stabilise a manufacturing-heavy economy. The release lands against a backdrop of persistent deflationary pressure in producer prices, cautious consumer spending and a property sector that has yet to find a durable floor.\n\nThe headline number should be read with care. Industrial profit growth in China is heavily skewed by a handful of capital-intensive sectors, particularly upstream commodity producers, chemicals and equipment manufacturing tied to infrastructure and export demand. Export-facing categories have benefited from front-loading ahead of tariff deadlines in key markets, a timing effect that can flatter a single month without reflecting underlying demand.\n\nMeanwhile, downstream consumer-goods producers continue to operate in a deflationary pricing environment where headline revenue growth comes from volumes rather than price. That distinction matters: profit expansion driven by cost compression or input-price relief is not the same as profit expansion driven by demand.\n\nFor global executives, the signal is one of selective recovery rather than a broad-based turn. China's industrial base remains a formidable source of scale and cost efficiency, but pricing power is concentrated up the value chain, and firms exposed to domestic consumer demand should assume continued margin pressure. Multinationals sourcing from China should watch whether the improvement broadens into mid-tier suppliers over the next two quarters, which would indicate genuine demand recovery rather than stimulus-driven volatility. Until then, the prudent posture is to treat single-month Chinese prints as noisy and to weight the export-linked data more heavily than the domestic indicator.",
+    "Why It Matters": "A one-month industrial profit uptick does not by itself signal a sustainable recovery. Investors should watch whether improvement broadens beyond upstream commodity and export-linked sectors into domestic consumer supply chains.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "Chinese industrial profit growth accelerated to its fastest pace in five months, Reuters reported, offering a rare bright spot for a manufacturing base still grappling with soft demand. The uneven character of the rebound suggests policy support is lifting selected sectors rather than the whole economy."
+   }
+  },
+  {
+   "id": "recjGzZEWimniUFc4",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://news.cgtn.com/news/2026-11-26/China-unveils-services-trade-plan-to-boost-global-competitiveness-1SnKpdHkHg4/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=Business",
+    "Headline": "Beijing Bets on Services and AI Exports With New Five-Year Trade Plan",
+    "Read Time": "4 min",
+    "Time": "06:00",
+    "Date": "2026-11-28",
+    "Category": "Policy",
+    "Source EN": "CGTN",
+    "Slot": 2,
+    "Tag": "POLICY",
+    "Source ZH": "中国国际电视台",
+    "Body": "China has unveiled a new five-year plan to expand services trade, with an emphasis on emerging AI services, broader market opening and easier cross-border movement of capital, talent, technology and data, according to CGTN Business. The blueprint represents a deliberate pivot in export strategy, moving beyond the goods-led model that has driven China's trade surplus for two decades.\n\nThe timing is instructive. Facing rising tariffs and scrutiny on manufactured exports in Western markets, Beijing is seeking new growth vectors in services, where its position is smaller but its ambitions are clearly larger. AI-related services sit at the centre of the plan, reflecting a belief that Chinese firms can compete in software, data processing and applied artificial intelligence even as advanced semiconductor access remains constrained.\n\nThe hard part is execution. Services trade depends on the very things China's regulatory system has historically restricted: free data flows across borders, mobility for foreign professionals, and transparent, predictable treatment of foreign service providers. The plan's language on easier cross-border flows is therefore the operative detail, not the aspirational packaging.\n\nFor multinationals, the plan opens a two-sided opportunity. Firms in legal, financial, logistics and enterprise software services may find greater market access if the promised liberalisation materialises, while investors in Chinese AI services companies gain a policy tailwind that could eventually improve their export viability. The risk is that the opening is calibrated and reversible: Beijing retains discretionary control over data and technology flows, and enforcement may differ sharply between free-trade pilot zones and the rest of the country. Global executives should watch for concrete implementation measures, particularly on cross-border data, rather than treating the plan as a liberalisation event in itself.",
+    "Why It Matters": "China's services trade push could open meaningful access for foreign professional-services and software firms, but only if cross-border data and talent measures are actually implemented. The AI services focus also signals where Beijing wants to compete next.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "China unveiled a five-year plan to expand services trade, prioritising emerging AI services, market opening and smoother cross-border flows of capital, talent, technology and data, according to CGTN. The plan marks a shift in emphasis from goods to higher-value services exports."
+   }
+  },
+  {
+   "id": "recmQeya9YDqBAHFZ",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://www.huxiu.com/article/4909103.html?f=rss",
+    "Headline": "The Ramen Receipt That Exposes Dine-In's Pricing Trap",
+    "Read Time": "4 min",
+    "Time": "06:00",
+    "Date": "2026-11-28",
+    "Category": "Consumer",
+    "Source EN": "Huxiu",
+    "Slot": 3,
+    "Tag": "ANALYSIS",
+    "Source ZH": "虎嗅",
+    "Body": "A Huxiu opinion piece has sparked discussion by examining a comparison of the same ramen shop's delivery and in-store menus. The author found that after delivery platform discounts on a signature dish, the takeaway price came close to what a dine-in customer might pay, with discount amounts applying almost entirely to the noodle dish itself. Side items such as fried chicken were priced identically across both channels, Under the same unit price, in the article's framing, the imbalance sits in the main dish.\n\nThe significance goes beyond one bowl of ramen. In China's food delivery ecosystem, platforms and merchants jointly fund subsidies that make delivered food look cheaper than eating in. For restaurants that have invested in premium interiors and service, this creates a structural pricing problem: their own menus are pushing customers online.\n\nThe economics are uncomfortable. Delivery orders carry platform commissions, packaging costs and higher marketing spend, yet the visible customer price is lower than the dine-in equivalent. Merchants absorb the difference, accepting thinner margins on delivery in exchange for volume and algorithm-driven visibility. But as delivery share rises, so does dependence on platforms whose commission terms and traffic allocation are set externally.\n\nFor global operators with China exposure, the lesson is that delivery in China is not a neutral additional channel but a competing one that resets customer price expectations. Brands entering or expanding in the market should design separate, defensible menu architecture for delivery rather than mirroring dine-in offerings at subsidised prices, and should model platform dependence as a strategic risk rather than a marketing cost.",
+    "Why It Matters": "Chinese delivery platforms are reshaping restaurant pricing power, and merchants that mirror dine-in menus online risk cannibalising their highest-margin channel. International operators should treat delivery-channel architecture as a core pricing decision.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "A Huxiu contributor's comparison of the same ramen shop's delivery and in-store menus shows delivery discounts often nearly match in-store menu prices. The episode highlights how China's food delivery discounts are eroding the economics of dine-in restaurants."
+   }
+  },
+  {
+   "id": "recAEZgMomR6NeIpt",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://www.huxiu.com/article/4909100.html?f=rss",
+    "Headline": "Zhao Benshan's AI Covers Show a Kinder Side of Tech, Until the Trust Breaks",
+    "Read Time": "4 min",
+    "Time": "06:00",
+    "Date": "2026-11-28",
+    "Category": "Consumer",
+    "Source EN": "Huxiu",
+    "Slot": 4,
+    "Tag": "TREND",
+    "Source ZH": "虎嗅",
+    "Body": "A reflective Huxiu commentary recounts how Northeast China's best-known comic performer, Zhao Benshan, recorded a genuine vocal version of a song originally popularised through AI voice cloning. According to the account, the comic legend, 69, bought the rights from the original grassroots songwriters after a synthetic version of his voice went viral, then recorded the vocals himself. Within about a week, the piece notes, the mood shifted and criticism followed.\n\nThe episode is revealing on several levels. Technologically, AI voice synthesis has reached a point where consumers cannot reliably distinguish it from a celebrity's real performance. Socially, a public figure choosing to honour rather than litigate against an unauthorised imitation won goodwill, but the rapid reversal shows how fragile that goodwill is once audiences question where the machine stops and the human starts.\n\nFor China's content and entertainment industry, the lesson is that AI has become an accepted production tool even as public sentiment about it remains volatile. Consumers react warmly to authenticity that AI clears the path for, but react sharply to the perception of being manipulated. Entertainment firms, brand marketers and platforms using synthetic voices should expect reputational swings no technical compliance can fully prevent.\n\nFor global executives, the case illustrates a market where AI adoption is fast, cheap and far ahead of rules governing voice rights and disclosure. Brands using synthetic media in China should secure clear rights, disclose synthetic elements in ways local audiences find fair, and recognise that Chinese consumers' tolerance for AI imitation is real but conditional, and it can reverse within days.",
+    "Why It Matters": "Chinese consumers are broadly tolerant of AI-generated content, but that tolerance can flip fast when authenticity is questioned. Brands using synthetic voices or avatars in China should secure rights and disclose clearly before audiences do it for them.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "The comic legend Zhao Benshan recorded a real version of an AI-imitated song that had gone viral, a Huxiu commentary recounts, before a backlash followed within days. The episode captures rising public anxiety about AI authenticity in China's content economy."
+   }
+  },
+  {
+   "id": "recZMIlSLBCIlXpGI",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://luxe.co/post/490340",
+    "Headline": "Why Luxury Perfume Brands Are Suddenly Talking Terroir and Vintage",
+    "Read Time": "4 min",
+    "Time": "06:00",
+    "Date": "2026-11-28",
+    "Category": "Consumer",
+    "Source EN": "Luxe.CO",
+    "Slot": 5,
+    "Tag": "ANALYSIS",
+    "Source ZH": "华丽志",
+    "Body": "Luxury fragrance houses are increasingly borrowing from the wine and spirits playbook, using language of terroir and vintage to distinguish their products, according to Luxe.CO. The move reflects a crowded prestige category in which scent alone is hard to defend and marketers are reaching for provenance as a differentiator.\n\nThe logic is straightforward. In a market saturated with celebrity-backed launches and short product cycles, claiming that a raw material comes from a specific region, or that a given year's harvest varies, implies scarcity, craft and connoisseurship. It shifts the conversation from packaging and marketing budget to agricultural supply and the patience of the perfumer, both of which command premium pricing.\n\nAs Luxe.CO argues, however, the value of a terroir strategy does not lie in attaching a place name to a product. Provenance claims are only as strong as the verifiable supply chain behind them. If the raw material is a small share of a composition, if vintages do not genuinely differ in a way customers can perceive, or if sourcing stories cannot survive scrutiny, the positioning becomes decorative rather than defensible. Consumers of luxury fragrance in China are increasingly sophisticated and quick to compare notes online.\n\nFor brand leaders, the implication is that provenance should be treated as an operating model, not a copywriting device. Companies that lock in genuinely limited harvests, document supply chains and build collectible ranges around them can create durable differentiation; those that merely borrow vineyard vocabulary risk being read as marketing theatre. With China becoming a leading fragrance market, the credibility of these claims will be tested quickly and publicly.",
+    "Why It Matters": "Terroir and vintage positioning can lift perfume margins, but only when backed by verifiable supply chains and perceivable differences. Brands without genuine sourcing control risk the positioning being dismissed as marketing by increasingly knowledgeable Chinese consumers.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "Luxury fragrance houses are adopting wine-style language of terroir and vintage to differentiate products, Luxe.CO reports. The strategy works only if the provenance story translates into genuine product scarcity and credibility."
+   }
+  },
+  {
+   "id": "recVDUqZcnwwQ6BNr",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://luxe.co/post/490720",
+    "Headline": "Tiffany Deepens China Ties With Ocean Conservation Push in Sanya",
+    "Read Time": "3 min",
+    "Time": "06:00",
+    "Date": "2026-11-28",
+    "Category": "Retail",
+    "Source EN": "Luxe.CO",
+    "Slot": 6,
+    "Tag": "MARKETING",
+    "Source ZH": "华丽志",
+    "Body": "Tiffany & Co. staged its 'Love for Our Oceans' marine conservation event in Sanya, Hainan, on November 25, according to Luxe.CO, deepening a partnership with the Shanghai Soong Ching Ling Foundation to support ocean ecosystem protection in China. The initiative is positioned as a public welfare campaign rather than a product launch, a familiar format for luxury houses seeking visibility beyond the store floor.\n\nThe choice of location is telling. Hainan has become the mainland's duty-free showcase, drawing both tourism and luxury spending, so conservation programming there functions as soft brand reinforcement in front of high-net-worth consumers and travel retail operators. The event avoids pricing promotions at a moment when luxury demand in China is uneven, substituting civic association for discounting.\n\nThe foundation's brand carries history and public recognition in China; it is named after the wife of Sun Yat-sen and is tightly linked to national memory, making it a credible partner for a foreign brand seeking civic legitimacy. For Tiffany, which sits inside LVMH, conservation messaging also connects to the group-level environmental agenda and to the wider retail trend of tying marketing to measurable local causes.\n\nGlobal executives should read this as part of a broader shift: philanthropy is now a competitive marketing channel in China, and the measure of success is local association rather than media reach. Brands that build durable partnerships with respected domestic institutions tend to weather sentiment swings better than those that rely on celebrity amplification alone. Luxe.CO did not disclose the financial scale of the commitment, so the tangible impact remains to be demonstrated, while the positioning benefits are more immediate.",
+    "Why It Matters": "Luxury brands in China are increasingly using environmental philanthropy as marketing infrastructure, not just CSR. Tiffany's Hainan push signals that credibility with domestic institutions now matters as much as celebrity-led campaigns, a template worth watching as luxury demand cools.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "Tiffany & Co. held its 'Love for Our Oceans' conservation event in Sanya, Hainan, on November 25, expanding a partnership with the Shanghai Soong Ching Ling Foundation aimed at marine ecosystem protection in China. The luxury jeweler is using environmental philanthropy as a marketing lever in a market where brand loyalty is increasingly tied to local social contribution."
+   }
+  },
+  {
+   "id": "rec8ox08C2RoeAcEG",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://www.huxiu.com/article/4909104.html?f=rss",
+    "Headline": "Chinese Bus Makers Face Security Politics, Not Just Tariffs, in Europe",
+    "Read Time": "3 min",
+    "Time": "06:00",
+    "Date": "2026-11-28",
+    "Category": "Travel",
+    "Source EN": "Huxiu",
+    "Slot": 7,
+    "Tag": "ANALYSIS",
+    "Source ZH": "虎嗅",
+    "Body": "A Norwegian regional transport committee has asked the central government to decide which bus manufacturers meet security requirements and to cover the extra procurement costs that follow, according to local media cited by Huxiu. The Buskerud county move traces back to an August policy proposal to reduce public transport dependence on suppliers from countries lacking security policy cooperation with Norway. Chinese bus makers are the implicit target.\n\nThe context is an accelerating export story. China's bus statistics network data cited by Huxiu show October new-energy bus exports of 1,874 units, up 55.4% year on year, with cumulative exports of 17,858 units in the first ten months, up 29.5%. In the first half of this year, European battery-electric bus registrations reached 8,141, up 49%, with Yutong leading at 1,636 units ahead of Iveco-linked brands, according to the same account.\n\nWhat has changed is the policy instrument. When Brussels imposed countervailing duties on Chinese battery-electric cars in 2024, the scope covered vehicles up to nine seats, leaving large and medium electric buses outside the tariff net. Two years on, procurement rules, security reviews and liability shifting are replacing tariffs as the binding constraint in Europe, and they are harder to litigate against at the WTO because they are framed as public procurement discretion.\n\nFor executives, the lesson is that market access in Europe increasingly runs through local political legitimacy rather than price competitiveness. Suppliers who cannot demonstrate security cooperation and local industrial participation may face exclusion even where their products win on cost and delivery. Chinese bus makers' export momentum is real, but the next phase of expansion will be decided in county councils and national security reviews, not only in pricing meetings.",
+    "Why It Matters": "Procurement security rules are replacing tariffs as the main barrier to Chinese bus exports in Europe. Investors should track policy processes at the county and national levels, which can exclude suppliers with no trade remedy case or WTO route to challenge.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "Norway's Buskerud county has asked the central government to determine which bus manufacturers meet security standards and to absorb the additional procurement costs, according to local reports cited by Huxiu. The debate stems from an August policy proposal to reduce reliance on suppliers from countries without security cooperation agreements, a rule that would fall mainly on Chinese bus makers even as their exports continue to climb."
+   }
+  },
+  {
+   "id": "recrmmyp5yVisD3W9",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://www.pinchain.com/article/353549",
+    "Headline": "Chongqing Becomes First-Choice China Destination for Laotian Travelers",
+    "Read Time": "3 min",
+    "Time": "06:00",
+    "Date": "2026-11-28",
+    "Category": "Travel",
+    "Source EN": "Pinchain",
+    "Slot": 8,
+    "Tag": "INBOUND",
+    "Source ZH": "品橙旅游",
+    "Body": "Many Laotian visitors are choosing Chongqing as their first-choice destination when traveling to China, according to Pinchain, a sign of how inbound tourism is deepening in China's near-abroad. The southwestern megacity, known for its cliffside skyline and spicy cuisine, is drawing travelers from a market that Chinese tourism authorities have courted through visa facilitation and transport connectivity.\n\nThe structural driver is the rail and road network tying Laos to China. The China-Laos railway has cut travel times and costs, and Chongqing serves as a major hub for onward connections toward other parts of the country. For Laotian travelers, the city is a practical gateway as much as a destination.\n\nFor the tourism industry, the composition of inbound demand is shifting. Arrivals from Southeast Asia are growing faster than long-haul Western traffic, which has recovered more slowly. That changes what hotels, retailers and airlines need to offer: shorter trips, more budget-to-midscale capacity, and food and shopping experiences tailored to regional tastes. Chinese authorities have expanded visa-free entry for several countries and encouraged regional campaigns to attract such visitors.\n\nThe story also matters politically. Cross-border tourism is a tangible outcome of Chinese infrastructure investment in Southeast Asia, and it feeds local service-sector employment in inland cities that have otherwise struggled to capture international visitors. Pinchain did not provide arrival statistics, so the scale of the flow remains unclear.\n\nExecutives in travel and retail should watch intra-Asia demand as the more reliable near-term growth engine for China inbound, even as they wait for European and American visitor volumes to normalize.",
+    "Why It Matters": "Southeast Asian travelers are becoming the reliable base of China's inbound recovery, reshaping demand toward shorter, midscale, food-and-shopping-led trips. Hotels and retailers should align product to regional tastes rather than long-haul Western preferences.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "Many Laotian tourists now treat Chongqing as their preferred entry point for travel in China, according to Pinchain. The pattern reflects the widening reach of China's inbound recovery into Southeast Asia, supported by rail links and visa facilitation."
+   }
+  },
+  {
+   "id": "rec7wuqAO2eskxmUo",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://www.pinchain.com/article/353456",
+    "Headline": "Hot Spring Searches Surge 174% as Chinese Travelers Chase Winter Warmth",
+    "Read Time": "3 min",
+    "Time": "06:00",
+    "Date": "2026-11-28",
+    "Category": "Travel",
+    "Source EN": "Pinchain",
+    "Slot": 9,
+    "Tag": "OTA REPORT",
+    "Source ZH": "品橙旅游",
+    "Body": "Hot spring-related searches on Tongcheng Travel jumped 174% month on month, according to the online travel agency's report carried by Pinchain. The figure captures a familiar seasonal pivot: as temperatures fall, Chinese travelers shift from sightseeing toward short-haul wellness and leisure trips built around warm water, hotels and food.\n\nThe segment is strategically significant because it is domestic and high-frequency. Hot spring resorts cluster around major cities and rely heavily on weekend demand from middle-income households. That makes them less sensitive to international aviation capacity and visa policy than outbound travel, and more sensitive to local income expectations and discounting. The search spike, rather than a booking figure, signals intent; conversion will depend on pricing and availability over the December and Lunar New Year period.\n\nThe broader OTA picture matters too. Tongcheng, which is strong in lower-tier cities, uses such search data as a demand signal for hotel and package partners. A 174% climb in interest typically precedes promotional pushes by resorts, and operators with strong online channel management should benefit more than those relying on offline group business.\n\nFor investors, domestic leisure remains the most resilient part of the Chinese travel complex, but it is also a crowded and price-competitive market. Watch whether the surge converts into higher average daily rates or into discount-led volume. The data only measures search interest, so margin outcomes remain an open question for the winter season.",
+    "Why It Matters": "Domestic wellness travel is a reliable seasonal pocket of Chinese consumption, insulated from outbound capacity constraints. Hospitality investors should watch whether search interest converts to pricing power or discount-driven volume as winter peak approaches.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "Hot spring searches on Tongcheng Travel rose 174% month on month, according to the online travel agency, as winter demand shifts toward short-distance wellness trips. The data points to a seasonal but durable segment for domestic hospitality."
+   }
+  },
+  {
+   "id": "recJMROFLTc1lqamM",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://www.huxiu.com/article/4909105.html?f=rss",
+    "Headline": "DeepSeek Shows Users the Meter Running on AI Chat",
+    "Read Time": "3 min",
+    "Time": "06:00",
+    "Date": "2026-11-28",
+    "Category": "Tech",
+    "Source EN": "Huxiu",
+    "Slot": 10,
+    "Tag": "ANALYSIS",
+    "Source ZH": "虎嗅",
+    "Body": "DeepSeek's Android app, updated to version 2.10.0, now shows users the token consumption of each conversation and its value calculated at API pricing, according to Caixin's Tech News and Jiemian reports cited by Huxiu. In one disclosed test, a simple greeting consumed 60 input and 51 output tokens, valued at about 0.000528 yuan under peak-hour pricing with input cache misses. The page still says 'free.'\n\nTen days earlier, DeepSeek had already trimmed free-tier limits: shorter single text inputs or about 40,000 characters, inability to continue long conversations after seven days of inactivity, and prompts to wait for quota recovery after sustained use. Capping usage and revealing price are two halves of the same strategy, turning invisible compute consumption into a number ordinary users can see.\n\nThe significance goes beyond one app. Chinese AI labs have spent two years competing on capability while training users to expect free access. That is expensive, and no consumer-scale business can sustain it indefinitely. By exposing token costs, DeepSeek is both educating users and setting expectations for a paid tier. The approach resembles metered utilities more than software subscriptions, and it invites comparison across models on cost per useful answer, not just benchmark scores.\n\nFor investors, the pricing experiments matter because they test Chinese consumers' willingness to pay for AI at all. If metering sticks, margins in inference could become visible and comparable across labs. If it sparks user churn toward free rivals, the sector's monetization timeline slips again. The reported figures are not a billing change, so no one pays yet, but the meter is running.",
+    "Why It Matters": "DeepSeek is conditioning users for paid AI by showing token costs and capping free usage. Investors should read this as an early test of Chinese consumer willingness to pay, and of whether inference margins can be made visible and comparable across AI labs.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "DeepSeek's Android app now displays how many tokens each conversation consumes and what that usage would cost at API prices, according to Caixin's Tech News and Jiemian reports cited by Huxiu. The move follows recent caps on free-tier usage, signaling that the company is preparing users for a paid model."
+   }
+  }
+ ]
+}
