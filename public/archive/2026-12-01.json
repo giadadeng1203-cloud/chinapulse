@@ -1,0 +1,206 @@
+{
+ "date": "2026-12-01",
+ "records": [
+  {
+   "id": "recJPBlgXYrMsALMp",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://www.stats.gov.cn/english/PressRelease/202611/t20261130_1965970.html",
+    "Headline": "China's Industrial Profits Slow Into Year-End as Price Squeeze Persists",
+    "Is Lead": true,
+    "Read Time": "3 min",
+    "Time": "06:00",
+    "Date": "2026-12-01",
+    "Category": "Policy",
+    "Source EN": "National Bureau of Statistics",
+    "Slot": 1,
+    "Tag": "DATA RELEASE",
+    "Source ZH": "国家统计局",
+    "Body": "China's National Bureau of Statistics published its January–October tally of profits at industrial enterprises above designated size on November 30, the standard monthly gauge of how the country's factory base is performing. According to the NBS, the release covers the cumulative earnings of larger industrial firms through the first ten months of 2026, a cohort that spans state-owned heavy industry, private manufacturers and much of the export complex.\n\nThe timing matters. October and November data carry outsized weight this year because they capture the period after a prolonged stretch of soft producer prices, when Chinese factories have been selling more volume at thinner margins. Industrial profits have become the single most-watched indicator of whether deflationary pressure is easing at the corporate level, since headline GDP and industrial output can look healthy even as earnings compress.\n\nThe composition of the numbers is as important as the headline. Profit growth at upstream miners and materials producers tends to swing with commodity prices, while mid-stream equipment makers and downstream consumer-goods firms reflect domestic demand and export pricing power. A widening gap between these segments would suggest that cost pressure is being absorbed unevenly, with consumer-facing manufacturers bearing the brunt.\n\nFor global executives, the read-through is twofold. First, Chinese industrial profitability shapes the pricing behaviour of the country's exporters, which in turn feeds trade friction in markets from Brasilia to Brussels. Second, sustained margin weakness would constrain the capital spending that supports demand for foreign machinery, components and industrial software. A stabilisation in profits, by contrast, would underpin a more durable recovery narrative heading into 2027.",
+    "Why It Matters": "Industrial profits are the best proxy for Chinese corporate earnings power and export pricing behaviour. A continued squeeze implies more aggressive Chinese pricing abroad and softer capex demand for foreign suppliers; stabilisation would support a more constructive 2027 outlook.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "The National Bureau of Statistics released January–October profit figures for industrial enterprises above designated size, offering the clearest read yet on how Chinese manufacturers are faring as the year closes. The release lands amid persistent producer-price deflation and uneven export demand. Investors will watch the margin picture for signals on 2027 capex intentions."
+   }
+  },
+  {
+   "id": "recmOAceGTQcL4NA8",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://www.scmp.com/news/china/article/3376354/chinese-ambassador-brazil-denies-china-shock-brasilia-steps-trade-defences",
+    "Headline": "China's Brazil Envoy Rejects 'China Shock' as Brasilia Hardens Trade Defences",
+    "Read Time": "3 min",
+    "Time": "06:00",
+    "Date": "2026-12-01",
+    "Category": "Policy",
+    "Source EN": "South China Morning Post",
+    "Slot": 2,
+    "Tag": "TRADE TENSIONS",
+    "Source ZH": "南华早报",
+    "Body": "China's ambassador to Brazil, Zhu Qingqiao, used the opening of the annual Brazil-China Business Council conference in Sao Paulo on Monday to reject the idea that Chinese exports are damaging the industries of trading partners. According to the South China Morning Post, Zhu argued that \"the facts show that China's development does not represent a 'shock' but an opportunity,\" directly addressing a complaint that Brazilian manufacturers have raised with growing insistence this year.\n\nThe \"China shock\" framing, borrowed from the debate over Chinese imports in the 2000s, has gained currency in Brasilia as cheap Chinese goods have displaced domestic production in sectors such as steel, chemicals and consumer durables. Brasilia has responded by stepping up its trade-defence machinery, a shift that puts one of China's most important emerging-market partners on a more protectionist footing.\n\nThe diplomacy is delicate. Brazil is a major supplier of soybeans, iron ore and other commodities to China and a key destination for Chinese capital in energy and infrastructure. That complementarity has historically kept friction contained. But as Chinese manufacturers facing weak domestic demand look abroad for volume, the relationship is being tested on the industrial side even as it deepens on the commodity side.\n\nFor global business, the episode is a reminder that trade tensions are no longer a US–China or EU–China story. Middle-income manufacturing economies are building defensive tools, and Chinese exporters will face more numerous, if smaller, barriers. Companies with supply chains spanning both China and Latin America should expect more local-content requirements and slower customs treatment.",
+    "Why It Matters": "Trade friction is globalising: Brazil is tightening defences even while remaining a commodity partner. Multinationals should model rising non-tariff barriers across emerging markets and diversify sourcing away from single-country exposure.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "China's ambassador to Brazil, Zhu Qingqiao, pushed back on claims that Chinese exports are hollowing out trading partners' industries, speaking at the Brazil-China Business Council conference in Sao Paulo. His remarks come as Brazilian manufacturers intensify complaints and Brasilia moves to strengthen trade remedies. The exchange signals that commercial friction is spreading beyond the US and EU."
+   }
+  },
+  {
+   "id": "recBYL1fhoHsVlXpu",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://www.huxiu.com/article/4909714.html?f=rss",
+    "Headline": "China's Carmakers Are Learning They Don't Need All That Computing Power",
+    "Read Time": "3 min",
+    "Time": "06:00",
+    "Date": "2026-12-01",
+    "Category": "Consumer",
+    "Source EN": "Huxiu",
+    "Slot": 3,
+    "Tag": "ANALYSIS",
+    "Source ZH": "虎嗅",
+    "Body": "In a striking admission at Xpeng's technology day on November 25, chairman He Xiaopeng disclosed that through model distillation a single-chip version of the MONA L05 Max preserved more than 90% of the assisted-driving capability of its dual-chip premium sibling, according to Huxiu. Half the computing power, less than a tenth of the capability lost — a data point that neatly captures how China's smart-driving industry is shifting strategy.\n\nThe change is visible across the market. Huawei's Qiankun ADS SE has pushed urban assisted driving into vehicles priced under 200,000 yuan, while BYD has used low-compute pure-vision systems to bring advanced driver assistance into the 100,000-yuan mass market. Li Auto began pushing an end-to-end urban system this year onto vehicles running a single Horizon Journey 6M chip rated at 128 TOPS, a modest figure by recent standards.\n\nFor several years, the industry equated capability with raw compute. Hundreds of TOPS became table stakes and four-figure ratings crept into mid-priced cars. Chipmakers booked orders, automakers got marketing points, and capital markets were sold a story of ever-rising semiconductor content per vehicle. That narrative assumed every step forward in autonomy required more silicon.\n\nThe emerging evidence suggests otherwise. If algorithms and engineering efficiency can recover most of the capability at a fraction of the cost, the beneficiaries will be automakers' margins and consumers, while chip suppliers face a reset in pricing power. Nvidia, Qualcomm and their Chinese challengers will have to compete on software and integration rather than a pure TOPS race.",
+    "Why It Matters": "Semiconductor content per vehicle may peak sooner than the industry assumes, with implications for chipmakers' automotive revenue projections. Automakers that can deliver competitive assisted driving at low cost will gain margin and share in China's price war — and set the benchmark for global markets.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "Chinese automakers are discovering that advanced driver-assistance systems run well on far less computing power than the industry assumed, according to Huxiu. Xpeng's MONA L05 Max retains over 90% of the capability of its dual-chip variant using a single chip. The shift could rewrite the economics of the automotive semiconductor trade."
+   }
+  },
+  {
+   "id": "recPB7z68tfmZPGGw",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://www.huxiu.com/article/4909713.html?f=rss",
+    "Headline": "The Early AI Adopters Are the Ones Being Disrupted",
+    "Read Time": "3 min",
+    "Time": "06:00",
+    "Date": "2026-12-01",
+    "Category": "Consumer",
+    "Source EN": "Huxiu",
+    "Slot": 4,
+    "Tag": "ANALYSIS",
+    "Source ZH": "虎嗅",
+    "Body": "The most fashionable career advice of the past two years — that AI will not replace you, someone using AI better will — may be missing a deeper paradox, according to an analysis published by Huxiu. The people most likely to be swept aside by AI, the argument goes, are precisely those who moved first and most thoroughly rebuilt their businesses around it.\n\nThe illustration is a Hangzhou short-drama company that went all-in on AI last year, abandoning live-action production for AI-generated animated dramas, according to the account. The pivot initially looked inspired: its first release topped the Hongguo animation chart for eight straight days, one title approached two billion views, and headcount expanded from roughly twenty to more than a hundred in three months. On any startup stage, it was a textbook case of embracing new technology.\n\nBut the very success exposed the vulnerability. Workflows built on generative tools are cheap to replicate, so competitors — including far larger platforms — can enter without the studio's headcount or production history. The early adopter bore the cost of learning what worked, while latecomers capture the returns with lower risk and less overhead. Efficiency gains that can be copied are not moats; they are entry tickets.\n\nFor executives, the takeaway is that adopting AI is now table stakes, not differentiation. Sustainable advantage will come from assets that do not commoditise — proprietary data, distribution, brand trust and customer relationships. Companies should ask whether their AI investment builds something competitors cannot buy off the shelf.",
+    "Why It Matters": "AI adoption is being priced as a competitive advantage when it is rapidly becoming a commodity input. Investors should scrutinise whether AI-driven margin gains are defensible or simply invite lower-cost entrants.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "Companies that rushed to rebuild their businesses around AI are discovering that doing so makes them easier to disrupt, argues a Huxiu analysis. A Hangzhou short-drama studio that pivoted to AI-generated content illustrates the paradox. The lesson for executives is that AI-driven productivity gains are fast-copied and rarely durable moats."
+   }
+  },
+  {
+   "id": "recmgCIyr7crIgvFD",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://www.huxiu.com/article/4909709.html?f=rss",
+    "Headline": "The Office Skill That Beats Being Helpful: Knowing When Not to Hear",
+    "Read Time": "3 min",
+    "Time": "06:00",
+    "Date": "2026-12-01",
+    "Category": "Consumer",
+    "Source EN": "Huxiu",
+    "Slot": 5,
+    "Tag": "ANALYSIS",
+    "Source ZH": "虎嗅",
+    "Body": "Few office scenes are as familiar as the one described in a widely circulated essay republished by Huxiu: a colleague hovers by your desk, sighs about a spreadsheet that is too complex to finish before tonight's deadline, and never quite asks for help. Before your brain catches up, you have offered to do it, and an hour of unpaid overtime vanishes.\n\nThe essay, drawn from a WeChat account on cybernetics, proposes what it calls a deceptively simple social principle: if someone does not say it outright, treat it as unintelligible; if they say something you do not want to hear, treat it as unheard. Presented as blunt, the rule is really a pair of filters — read only the plain text, not the cipher; keep the signal, discard the noise.\n\nThe argument is that much workplace friction comes from people treating hints as requests, and turning politeness into obligation. The cost is not just time but resentment: the requester, having never formally asked, owes no formal debt, while the helper absorbs the work and the fatigue. For those who find refusal difficult, the rule offers a low-conflict exit.\n\nFor managers, the essay is a useful window into how Chinese white-collar workers are renegotiating unspoken obligations, particularly as AI tools compress tasks and blur job boundaries. Organisations that rely on informal goodwill to fill process gaps may find more resistance. Clearer workflows and explicit requests are likely to be appreciated by employees on both sides of the desk.",
+    "Why It Matters": "Changing norms around unspoken workplace favours signal rising worker pushback against hidden labour costs. Companies relying on informal workarounds to plug process gaps should make requests explicit and formalise workflows to retain talent.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "A widely shared Chinese essay argues that a simple social rule — act on the explicit, ignore the implied — protects professional boundaries and energy, according to Huxiu. The principle is gaining traction among white-collar workers tired of unspoken requests that quietly cost them hours. It reflects a broader shift in workplace norms around unpaid favours."
+   }
+  },
+  {
+   "id": "recywM2cMmm1uLCr8",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://luxe.co/post/495537",
+    "Headline": "Puig buys control of Parfums de Marly owner in $1.9bn niche fragrance play",
+    "Read Time": "4 min",
+    "Time": "06:00",
+    "Date": "2026-12-01",
+    "Category": "Retail",
+    "Source EN": "Luxe.CO",
+    "Slot": 6,
+    "Tag": "DEAL WATCH",
+    "Source ZH": "华丽志",
+    "Body": "Puig has agreed to take a 75% stake in Artessence Group, the holding company behind French niche perfume brands Parfums de Marly and Initio Parfums Privés, in a transaction that values the business at about $1.9bn, according to Luxe.CO. The deal gives the Spanish beauty group majority control of two fast-growing prestige fragrance labels that have built followings in Europe, the Middle East and, increasingly, Asia.\n\nThe move fits a familiar Puig template: buying control of founder-led or privately held fragrance assets and using its distribution and travel-retail muscle to scale them internationally. Puig has spent the past several years assembling a portfolio spanning owned brands and licensed fashion houses, leaning on fragrance as its profitability engine while prestige beauty outgrows mass cosmetics globally.\n\nNiche fragrance has been one of the most resilient corners of the beauty market. Higher price points, distinctive branding and repeat purchase behaviour have made independent perfume houses attractive to strategic buyers, and the $1.9bn valuation implies a rich multiple for a business of this size. For Puig, the appeal is less about adding volume than about owning brands with pricing power as it competes with larger luxury conglomerates.\n\nThe China angle is indirect but real. Parfums de Marly has been building a presence in China through cross-border e-commerce and selective retail, and fragrance remains one of the faster-growing beauty categories among Chinese consumers, even as the broader luxury market has cooled. Puig's capital and travel-retail relationships could accelerate that push — though a slowing Chinese luxury consumer cuts both ways. The deal still requires customary approvals, and how Puig integrates two founder-era brands without diluting their niche positioning will be the test.",
+    "Why It Matters": "The $1.9bn valuation is a benchmark for niche fragrance assets at a time when beauty M&A is repricing. For brand owners and investors, it signals that strategic buyers will still pay premium multiples for fragrance labels with pricing power and international runway, particularly those with early traction in Asia.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "Spain's Puig has agreed to acquire 75% of Artessence Group, the holding entity behind niche fragrance houses Parfums de Marly and Initio Parfums Privés, in a deal that values the business at roughly $1.9bn, according to Luxe.CO. The transaction extends Puig's run of acquisitions in high-margin prestige fragrance as the category outpaces mass beauty."
+   }
+  },
+  {
+   "id": "recgSETjaXqGkbg9v",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://www.pinchain.com/article/353617",
+    "Headline": "China's autumn-holiday travel wave ebbs, opening a quieter booking window",
+    "Read Time": "3 min",
+    "Time": "06:00",
+    "Date": "2026-12-01",
+    "Category": "Travel",
+    "Source EN": "Pinchain",
+    "Slot": 7,
+    "Tag": "MARKET TREND",
+    "Source ZH": "品橙旅游",
+    "Body": "Tongcheng Travel has signalled the end of the autumn-holiday travel surge and the opening of a quieter, off-peak booking window, according to a report from Pinchain. The online travel platform's commentary suggests demand is rotating out of the short autumn break that many Chinese families have used for regional trips, leaving a stretch in which operators must work harder to fill capacity.\n\nThe dynamic reflects how China's domestic travel market has come to work. Demand clusters around school calendars, public holidays and localised promotions, producing sharp peaks and troughs rather than steady year-round volume. When a holiday window closes, platforms and hotels pivot quickly to discounting, bundled packages and short-notice promotions aimed at retirees, remote workers and price-sensitive younger travellers.\n\nThe off-peak period is also a testing ground for the industry's new emphasis on value. With consumers still cautious about discretionary spending, travel platforms have leaned on cheaper short-haul destinations, rail-linked itineraries and aggressive couponing to keep booking volumes up even as average spending per trip comes under pressure. Off-peak windows are where that margin squeeze is most visible.\n\nFor global businesses, the read-across is that Chinese travel demand remains large but increasingly event-driven and price-sensitive. Airlines, hotel groups and duty-free operators with China exposure should expect lumpy demand tied to the academic calendar rather than a smooth recovery — and should treat the gaps between holidays as an opportunity to capture travellers who are flexible on timing but not on price.",
+    "Why It Matters": "Chinese travel demand is now highly concentrated around holiday windows, making off-peak periods a battleground on price. Brands and operators exposed to Chinese consumers should plan capacity and promotions around the school calendar rather than assuming steady demand.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "Tongcheng Travel is flagging the end of the autumn school-holiday travel peak and the start of an off-peak window, according to Pinchain. The shift points to a familiar pattern in Chinese tourism: demand concentrated in short bursts, with operators competing for value-conscious travellers in between."
+   }
+  },
+  {
+   "id": "rec5qPnoXQ7TsYjKa",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://www.pinchain.com/article/353620",
+    "Headline": "China's winter sports season picks up where autumn travel left off",
+    "Read Time": "3 min",
+    "Time": "06:00",
+    "Date": "2026-12-01",
+    "Category": "Travel",
+    "Source EN": "Pinchain",
+    "Slot": 8,
+    "Tag": "MARKET TREND",
+    "Source ZH": "品橙旅游",
+    "Body": "Tuniu has reported that China's autumn travel period has drawn to a close, with winter snow-and-sports travel taking over as the next driver of domestic tourism consumption, according to Pinchain. The online travel agency's assessment frames a handover between two seasonal themes that increasingly shape how Chinese consumers plan trips.\n\nWinter travel in China has matured into a distinct product category. Ski resorts in the northeast and in northern regions, ice-and-snow festivals, and hot-spring and resort packages have become anchor offerings for the colder months, supported by improved high-speed rail links and heavier promotion from local governments eager to convert winter into a tourism season rather than a dead period. Snow sports have also gained a younger, more urban following since the Beijing Winter Olympics.\n\nFor travel platforms, the transition matters commercially. Autumn travel tends to be short-haul and family-oriented, while winter sports skew toward higher-spend, longer-stay trips that bundle equipment rental, lessons and accommodation. That mix can lift revenue per booking, but it also exposes operators to weather risk: a poor snow season can wipe out demand that cannot easily be redirected elsewhere.\n\nThe broader signal is that China's domestic travel market is increasingly organised around themed seasons rather than a single summer peak. For hospitality, apparel and equipment brands with China exposure, winter sports represents a smaller but faster-growing niche — one worth tracking closely as local governments continue to subsidise resorts and events to keep consumption moving through the off-peak months.",
+    "Why It Matters": "Winter sports is becoming a reliable second season for China's travel industry, with higher spend per trip than autumn travel. Brands in outdoor apparel, equipment and hospitality should watch how aggressively local governments and platforms push snow tourism this winter.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "Tuniu says the autumn travel period has wrapped up and winter snow-and-sports travel is taking over as the main driver of China's cold-season tourism spending, according to Pinchain. The handover highlights how seasonal themes now structure the domestic travel calendar."
+   }
+  },
+  {
+   "id": "recX0NpHQanpHGBa2",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://www.pinchain.com/article/353634",
+    "Headline": "China's border crossings run ahead of last year as outbound travel recovers",
+    "Read Time": "3 min",
+    "Time": "06:00",
+    "Date": "2026-12-01",
+    "Category": "Travel",
+    "Source EN": "Pinchain",
+    "Slot": 9,
+    "Tag": "DATA RELEASE",
+    "Source ZH": "品橙旅游",
+    "Body": "Passenger volumes at a number of Chinese ports of entry and exit have surpassed the levels recorded in the same period last year, according to data reported by Pinchain. The figures add to a growing body of evidence that cross-border movement in and out of China is recovering, after several years in which travel was constrained by pandemic-era rules and then by slow restoration of flight capacity.\n\nThe recovery has been helped by policy. China has expanded visa-free entry arrangements for citizens of numerous countries, extended transit-without-visa schemes and restored more international flight routes, measures aimed at reviving inbound tourism and business travel. Outbound flows have also picked up as airlines rebuild schedules and Chinese travellers return to nearby destinations in particular.\n\nThe composition of the recovery matters as much as the headline. Business travel, student movement and visits to family and friends tend to recover ahead of pure leisure tourism, and spending per traveller has been slower to return than headcounts. Duty-free, luxury retail and hotel operators exposed to Chinese travellers have therefore seen volumes improve without a matching rebound in average spend.\n\nPort-level data is a useful leading indicator for the wider travel complex. If crossings continue to run ahead of last year through the winter and into the spring festival period, that would support airline capacity planning, airport retail and destination marketing. The main risks are the pace at which international routes are restored and the strength of consumer confidence — both of which determine whether higher passenger numbers translate into higher spending.",
+    "Why It Matters": "Rising border crossings point to a durable recovery in China's cross-border mobility, a positive for airlines, airports and travel retailers. But volume recovery is outpacing spend, so investors should watch per-traveller spending and route capacity, not just headcounts.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "Total passenger volumes at multiple Chinese ports of entry and exit have exceeded the same period last year, according to Pinchain. The data adds to evidence that cross-border mobility is recovering, with visa policy and flight capacity the key variables."
+   }
+  },
+  {
+   "id": "rec0e1FK7hJNGEUzx",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://www.huxiu.com/article/4909717.html?f=rss",
+    "Headline": "Washington's chip fight: export curbs by rule, relief by permission",
+    "Read Time": "4 min",
+    "Time": "06:00",
+    "Date": "2026-12-01",
+    "Category": "Tech",
+    "Source EN": "Huxiu",
+    "Slot": 10,
+    "Tag": "ANALYSIS",
+    "Source ZH": "虎嗅",
+    "Body": "Nvidia's board unanimously reinstated Jensen Huang as president, CEO and director effective immediately on November 22, saying it had consulted senior US government officials and concluded his return posed no national security risk, according to an account published by Huxiu. President Trump told CNBC the same week that he had brokered the arrangement. On the same day, the Commerce Department published a rule adding seven entities, including Singapore-based data centre firm Megaspeed, to the Entity List, requiring licences for controlled exports that are reviewed under a presumption of denial.\n\nThe juxtaposition is the story. One arm of the US government moved to accommodate its most important semiconductor company; another moved to tighten controls on entities suspected of diverting chips to China. Megaspeed is reportedly under investigation over allegations of transshipment, a reminder that enforcement now focuses as much on intermediaries and routing as on end users in China itself.\n\nThe episode has sharpened a debate in Washington over how chip policy should be made. Some Democrats fear licensing discretion will loosen controls on China; industry press has argued the regime is shifting from administrative flexibility toward legislated constraint, and Barclays is said to see the CEO's reinstatement as adding momentum to congressional action. Either way, the direction of travel is toward rules rather than relationships.\n\nFor global companies, the practical lesson is that export compliance must be designed for both vectors at once: tighter entity listings and licensing presumptions, and political intervention that can move individual cases unpredictably. Supply chains routed through third countries such as Singapore face heightened scrutiny, and the gap between what is permitted and what is politically tolerated remains the central risk for anyone selling advanced computing hardware into or around China.",
+    "Why It Matters": "US chip policy is being set by two hands at once — discretionary licensing and rule-based blacklisting — which makes compliance planning harder, not easier. Companies with Asia-linked supply chains, especially those routing through Singapore and other entrepôts, should assume closer scrutiny of end customers and transshipment.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "Nvidia's board restored Jensen Huang as president, CEO and director after what it described as input from senior US officials, while the Commerce Department added seven entities to its export blacklist, according to Huxiu. The twin moves expose a widening split between rule-based tightening and discretionary relief in US chip policy toward China."
+   }
+  }
+ ]
+}
