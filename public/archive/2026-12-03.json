@@ -1,0 +1,206 @@
+{
+ "date": "2026-12-03",
+ "records": [
+  {
+   "id": "recmq9JufTDukdOJ0",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeG10Z2lrM0hYR25tU2dLMW1FaEhxSHljR2llellXMDJYc25MTDRLVWhSMmttdERqX3hHTlFGaTZ2VXA1b0Q5Z2FkSFVDTnVvSlp4VlZ2Vnc5dFFza1dSb1hZYzZFWjJsUUtPZFVvU3ZUQ1d3anh4RDhLMFl1akVZOHVpZ1ZMLVdsdzhvakxPeHdEZjNVSzNaWWpkel8wQ0lHTFc1NV9uRVlibUg1RVhoZnZ5SEFuRHJnUmtyaHc5N0EwSWVlWlU4TFdla3NZTHotOFNB?oc=5",
+    "Headline": "China's Tech Giants Reroute Nvidia Budgets to Domestic AI Chips",
+    "Is Lead": true,
+    "Read Time": "4 min",
+    "Time": "06:00",
+    "Date": "2026-12-03",
+    "Category": "Policy",
+    "Source EN": "Reuters",
+    "Slot": 1,
+    "Tag": "MARKET MOVE",
+    "Source ZH": "路透社",
+    "Body": "Three of China's largest technology platforms — Tencent, Alibaba and ByteDance — are redirecting budgets previously earmarked for Nvidia hardware toward domestic chip suppliers, according to a Reuters exclusive citing unnamed sources. The reported pivot comes as tightening US export controls continue to restrict Chinese firms' access to the most advanced American AI accelerators.\n\nThe move, if confirmed at scale, would represent one of the clearest signs yet that Washington's restrictions are reshaping the purchasing behaviour of China's biggest compute buyers rather than simply delaying it. Beijing has simultaneously encouraged state-linked and private buyers to favour locally designed silicon, and domestic suppliers have rushed to fill the gap with accelerators positioned as workable substitutes for constrained Nvidia parts. The three companies are among China's most voracious consumers of AI compute, spending heavily to train and serve large models across cloud, advertising and consumer applications.\n\nThe practical question is capability, not intent. Domestic chips remain widely seen as trailing Nvidia's top-tier offerings in raw performance and software maturity, meaning the reallocation likely reflects availability as much as preference. For Nvidia, the development underscores how export policy is gradually eroding its China addressable market, even as global demand elsewhere remains robust.\n\nFor global investors, the story cuts two ways: it validates the investment case for China's domestic semiconductor supply chain, but it also raises the prospect of higher training costs and slower model development for Chinese platforms. Watch for follow-through in earnings commentary from chip designers and cloud providers, and for whether the shift proves durable or reverses should restrictions ease.",
+    "Why It Matters": "A sustained shift by Tencent, Alibaba and ByteDance toward domestic silicon would entrench China's semiconductor supply chain and shrink Nvidia's long-term China market. Investors should track domestic chip order momentum and any signs of performance gaps affecting Chinese AI model competitiveness.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "Tencent, Alibaba and ByteDance are reportedly redirecting spending away from Nvidia toward homegrown AI accelerators as US export curbs bite, according to Reuters. The shift would mark a structural reallocation of China's compute capex and a windfall for domestic chip designers."
+   }
+  },
+  {
+   "id": "rec4TAcXZZ0WdKGMl",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://www.pinchain.com/article/353729",
+    "Headline": "China Extends Visa-Free Entry for 49 Countries Through 2026",
+    "Read Time": "3 min",
+    "Time": "06:00",
+    "Date": "2026-12-03",
+    "Category": "Policy",
+    "Source EN": "Pinchain",
+    "Slot": 2,
+    "Tag": "REGULATION",
+    "Source ZH": "品橙旅游",
+    "Body": "China has decided to extend its unilateral visa-free entry policy for citizens of 49 countries until the end of next year, according to a report from travel industry outlet Pinchain. The extension keeps in place one of Beijing's most visible tools for courting foreign visitors and shoring up inbound travel.\n\nSince reopening its borders, China has progressively widened visa-free access, adding countries in Europe, Asia and beyond, and lengthening permitted stays. The policy has been paired with other measures aimed at easing friction for arriving travellers. The extension removes a looming expiry date that could otherwise have disrupted bookings and corporate travel planning into 2026.\n\nThe timing reflects a broader official priority: inbound tourism and foreign business travel have recovered more slowly than outbound flows, and authorities have treated visa facilitation as a low-cost lever to stimulate spending. For airlines, hotel groups and luxury brands reliant on foreign shoppers, a stable visa regime provides more certainty for planning and marketing.\n\nThe measure also carries a diplomatic dimension, projecting openness at a moment when geopolitical tensions and tighter data and security rules have made some foreign executives more cautious about travel to China. Yet visa policy alone is unlikely to fully restore pre-pandemic visitor volumes. The extension buys time rather than resolving the deeper issues of flight capacity, corporate travel budgets and perceived ease of doing business on the ground.",
+    "Why It Matters": "The visa extension gives travel, hospitality and luxury operators a firmer planning horizon for inbound China demand into 2026. It is a confidence signal for foreign business travel, though a full recovery still hinges on flight capacity and corporate appetite.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "Beijing has extended its unilateral visa-free policy for travellers from 49 countries until the end of next year, according to Pinchain. The move signals a continued push to revive inbound tourism and business travel after a slow post-pandemic recovery."
+   }
+  },
+  {
+   "id": "recO1UVj07MQyHzdZ",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://www.huxiu.com/article/4910439.html?f=rss",
+    "Headline": "Sequoia Backs Snack Chain Jinlimen as Fresh-Snack Bets Heat Up",
+    "Read Time": "4 min",
+    "Time": "06:00",
+    "Date": "2026-12-03",
+    "Category": "Consumer",
+    "Source EN": "Huxiu",
+    "Slot": 3,
+    "Tag": "ANALYSIS",
+    "Source ZH": "虎嗅",
+    "Body": "Sequoia China has acquired a 7% stake in Jinlimen, a Changsha-based fresh-snack brand, according to a report from Huxiu. The December investment caps an unusual sequence: the company drew backing from KK Group and its founder Wu Yuening in September, then a further investment in October via a vehicle co-founded by Wu, former UC co-founder Liang Jie and a partner from a venture firm, before Sequoia's arrival.\n\nThree financings in three months, all into the same company, is a striking concentration of interest in a category — freshly prepared snacks — that has otherwise attracted little institutional capital. Faster-growing peers have yet to announce external funding, according to the report. Jinlimen has attracted an outsized narrative, portrayed variously as a queuing phenomenon and a bulk-buying Sam's Club imitator, with reported monthly sales per store of 1.5-2 million yuan and gross margins above 35%.\n\nThe skepticism is equally loud. Reports of cooling at its first Shanghai outlet and rough per-store extrapolations put annual retail sales near 900 million yuan, a modest base for a valuation reportedly at or above a previously floated 3 billion yuan ask. That gap between buzz and disclosed numbers is the crux of the debate.\n\nAnalysts should treat the round less as proof of a proven model than as a bet on a format still being defined — part grocery, part experience retail. The key questions are unit economics at scale, whether the queue-driven appeal travels beyond Hunan, and whether the Sequoia cheque anchors a broader re-rating of fresh-snack retail.",
+    "Why It Matters": "Consecutive rounds in a single fresh-snack brand suggest investors see a scalable format before the numbers fully support it. Watch store-level economics and geographic expansion for evidence the model travels beyond its home market.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "Sequoia China has taken a 7% stake in Changsha-based fresh-snack brand Jinlimen, according to Huxiu, capping a run of three financings in as many months. The deal highlights investor appetite for a niche format whose economics remain poorly understood."
+   }
+  },
+  {
+   "id": "recDaQsafJALgsSI1",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://www.huxiu.com/article/4910416.html?f=rss",
+    "Headline": "China's Unpaid Care Crisis Mirrors America's 'Sister' Debate",
+    "Read Time": "4 min",
+    "Time": "06:00",
+    "Date": "2026-12-03",
+    "Category": "Consumer",
+    "Source EN": "Huxiu",
+    "Slot": 4,
+    "Tag": "TREND ANALYSIS",
+    "Source ZH": "虎嗅",
+    "Body": "A Saturday Night Live sketch that satirised the assumption that a sister will provide free, round-the-clock care for ageing parents has sparked a broader social conversation in the United States, drawing more than 23 million views and commentary from figures including Melinda French Gates, according to a Huxiu essay by Mao Daqing. The sketch resonated, the piece argues, because it described a hidden reality: unpaid family care typically lands on women.\n\nThe essay draws a direct line to China, where the same demographic arithmetic is playing out at greater speed and scale. China's population is ageing rapidly, the working-age base is shrinking, and formal eldercare capacity remains thin relative to demand. As in the US, care responsibilities default to adult children — disproportionately daughters — often requiring career sacrifices, relocation or both.\n\nThe comparison matters for consumer and policy analysis alike. China has been building out commercial eldercare, insurance and community-based services, but the bulk of care still happens unpaid inside families. That suppresses measured GDP while consuming household time and savings, and it shapes demand for everything from home-health devices to senior-friendly housing and prepared food.\n\nFor brands, the caregiving burden is an under-recognised consumer segment. For policymakers, the SKETCH is a reminder that formalising and professionalising care is both a social and an economic agenda. Expect the issue to gain salience as China's elderly population grows.",
+    "Why It Matters": "Unpaid family care is a large, largely invisible economic burden that will intensify as China ages. Investors in eldercare, insurance and senior-focused consumer goods should treat the caregiving household, not just the elderly individual, as the real unit of demand.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "A viral US comedy sketch about unpaid family caregiving has resonated with Chinese families facing the same structural problem, writes Huxiu. Rapid ageing is pushing care responsibilities onto relatives, usually women, with little formal support."
+   }
+  },
+  {
+   "id": "rec6rH21YklZizXje",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://luxe.co/post/498359",
+    "Headline": "Prada Group Rebrands as 1913 Group, Uniting Seven Houses",
+    "Read Time": "3 min",
+    "Time": "06:00",
+    "Date": "2026-12-03",
+    "Category": "Retail",
+    "Source EN": "Luxe.CO",
+    "Slot": 5,
+    "Tag": "MARKET MOVE",
+    "Source ZH": "华丽志",
+    "Body": "Prada Group is changing its name to 1913 Group, according to a report from Luxe.CO. The name references the year Mario Prada opened the first Prada store in Milan, anchoring the corporate identity in the group's heritage while signalling a structure that now extends well beyond its namesake label.\n\nThe holding company now encompasses seven brands, including Prada, Miu Miu and Versace, reflecting a strategy of assembling a portfolio rather than operating as a single-house fashion business. Renaming the parent is a symbolic but meaningful step: it decouples the corporate entity from one brand, making room for a multi-brand identity and potentially for further acquisitions.\n\nThe move mirrors a broader trend among European luxury groups, which have increasingly organised around portfolio logic — as with LVMH and Kering — to manage brands at different price points and stages of growth. For Prada, the shift comes as the group balances the strength of Miu Miu's recent momentum against pressure on its core brand and a tougher global luxury market.\n\nThe key question is execution. A holding name change does not by itself deliver the operational discipline multi-brand groups require: distinct creative direction, shared back-office scale and disciplined capital allocation across houses with different trajectories. Investors will watch whether '1913 Group' presages more portfolio moves or remains a rebranding exercise.",
+    "Why It Matters": "Prada's rebrand to 1913 Group positions it explicitly as a multi-house luxury player spanning seven brands. Investors should watch for acquisition activity and how the group manages divergent brand momentum under one corporate roof.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "Prada Group is renaming itself 1913 Group, a nod to the founding of its first Milan store, per Luxe.CO. The holding now spans Prada, Miu Miu, Versace and four other brands, signalling an increasingly multi-house strategy."
+   }
+  },
+  {
+   "id": "recPLsoyx3V5Ilece",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://luxe.co/post/499128",
+    "Headline": "Anta and Hang Lung Tie Sustainability to the Lease Across 38 Stores",
+    "Read Time": "3 min",
+    "Time": "06:00",
+    "Date": "2026-12-03",
+    "Category": "Retail",
+    "Source EN": "Luxe.CO",
+    "Slot": 6,
+    "Tag": "DEAL WATCH",
+    "Source ZH": "华丽志",
+    "Body": "Anta Group and Hang Lung Properties have signed a group-level sustainable-development strategic cooperation covering 38 stores from five Anta brands, spread across 11 Hang Lung commercial projects in nine mainland cities and more than 11,000 square metres of leased space, according to Luxe.CO. Rather than a single flagship experiment, the deal binds an entire brand portfolio to one landlord's environmental agenda.\n\nThe structure is the story. Chinese landlords have dabbled in green leasing and tenant sustainability clauses for years, but usually store by store or mall by mall. A group-wide arrangement lets Hang Lung claim progress against its own carbon and building-efficiency targets while giving Anta a coordinated platform for its five brands instead of five separate negotiations. For Anta, whose portfolio spans mass-market sportswear to premium outdoor labels, the tie-up doubles as positioning: a domestic champion aligning with a Hong Kong-listed landlord known for premium, internationally branded retail assets.\n\nThe timing fits a broader push. Beijing's decarbonisation agenda has filtered into commercial real estate through building standards and tenant reporting requests, and landlords chasing global luxury and sportswear tenants increasingly need credible green credentials to compete. For multinational brands benchmarking their China footprints, group-level clauses with major landlords are becoming the expected standard rather than a differentiator.\n\nThe practical question is enforcement. Group-level memoranda often outpace store-level execution, and the announcement gives no detail on store refits, energy metering or verification. Watch whether the partnership produces measurable energy or waste reductions — and whether rivals such as Li Ning and international sportswear groups respond with similar multi-brand landlord deals.",
+    "Why It Matters": "Green leasing in China is moving from single stores to portfolio-level agreements, raising the baseline for any brand negotiating mall space. Landlords and retailers that can document sustainability performance will gain leverage in lease talks and with ESG-conscious investors; those treating it as marketing will face awkward questions at renewal.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "Anta Group and Hang Lung Properties have signed a group-level sustainability partnership covering 38 stores across 11 Hang Lung projects in nine mainland cities, with more than 11,000 square metres under lease. The agreement binds environmental commitments to a landlord-tenant relationship spanning all five Anta brands, a template Chinese retail is watching closely."
+   }
+  },
+  {
+   "id": "recOeuenkGZdRxuF5",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://www.pinchain.com/article/353715",
+    "Headline": "Foreign Travellers Are Adding China's Countryside to the Itinerary",
+    "Read Time": "3 min",
+    "Time": "06:00",
+    "Date": "2026-12-03",
+    "Category": "Travel",
+    "Source EN": "Pinchain",
+    "Slot": 7,
+    "Tag": "TREND REPORT",
+    "Source ZH": "品橙旅游",
+    "Body": "More foreign tourists are putting rural China on their itineraries, according to a trend report from Pinchain, as inbound travel shifts from checklist tours of major cities toward countryside stays and regional experiences.\n\nThe drivers are structural. China has widened visa-free entry and transit policies over the past two years, lowering the barrier for short-notice trips from Europe, Southeast Asia and beyond. At the same time, the country's high-speed rail and expressway networks now reach secondary and tertiary destinations that were impractical for independent foreign travellers a decade ago. Booking platforms have also localised foreign-language interfaces and payment options, easing friction that once confined visitors to the coastal metropolises.\n\nDestination marketing has adjusted. Provincial and county governments short of urban industrial anchors increasingly view inbound tourism as an economic lever, and village-level guesthouses, tea terraces, heritage towns and outdoor routes offer something the big cities cannot: space, quiet and a version of China that does not appear in business-travel itineraries. The trend echoes a global post-pandemic preference for nature and slow travel, but in China it also carries a soft-power dimension — rural hospitality as a counterpoint to the country's industrial image.\n\nThe commercial opportunity for outside players is indirect but real. Hotel groups, tour operators and travel platforms with international distribution can build rural China products where supply is fragmented and English-language booking is thin. Investors should watch whether inbound rural demand proves durable or remains a niche attached to visa-free travel, and how quickly payment, language and service standards improve outside the main hubs.",
+    "Why It Matters": "Inbound tourism growth is spreading beyond first-tier cities, creating openings for hoteliers, tour operators and booking platforms that can package rural China for foreign travellers. For consumer and retail brands, rising rural tourism signals spending power and aspiration in lower-tier regions that are often underweighted in expansion plans.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "A growing number of inbound visitors are pushing beyond Beijing, Shanghai and Xi'an into rural China, according to Pinchain. The shift reflects wider visa-free entry, better domestic transport links and demand for experiences that big-city itineraries cannot offer."
+   }
+  },
+  {
+   "id": "recCmRlcUpjcJsDGm",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://www.pinchain.com/article/353710",
+    "Headline": "Shanghai Inbound Arrivals Hit Record as Open-Door Policy Pays Off",
+    "Read Time": "3 min",
+    "Time": "06:00",
+    "Date": "2026-12-03",
+    "Category": "Travel",
+    "Source EN": "Pinchain",
+    "Slot": 8,
+    "Tag": "DATA RELEASE",
+    "Source ZH": "品橙旅游",
+    "Body": "Shanghai has posted a record number of inbound foreign arrivals, according to Pinchain, reinforcing the city's position as China's most internationally connected entry point and a test case for the country's open-door tourism strategy.\n\nThe recovery rests on policy. China has steadily expanded unilateral visa-free entry and visa-free transit over the past two years, and Shanghai — home to Pudong and Hongqiao airports, the country's busiest international gateways — is the main beneficiary. Municipal authorities have also worked on the softer side: foreign-card payment acceptance, multilingual signage, international-friendly taxi and metro access and expanded duty-free and retail offerings. The city's pitch, in effect, is that it is the easiest place in mainland China for a foreign visitor to land, move and spend.\n\nThat matters beyond tourism. Inbound arrivals are a leading indicator for business travel, conferences, exhibitions and the MICE economy — and for the hotels, retailers and carriers that depend on them. Shanghai's ability to convert airport throughput into city spending will shape how global brands allocate China budgets and how airlines schedule capacity back into the market.\n\nTwo caveats deserve attention. First, comparisons with pre-pandemic peaks depend heavily on the base and on how arrivals are counted, and a single record does not establish a durable trend. Second, Shanghai's success may not transfer to other cities that lack its air links and service infrastructure. Watch hotel occupancy and average room rates in the city, duty-free and luxury retail sales, and whether international airlines restore capacity at pace — those will show whether arrivals are translating into real spending.",
+    "Why It Matters": "Shanghai's record arrivals are a concrete signal that China's inbound recovery is real, with knock-on demand for hotels, luxury retail, aviation and exhibition venues. Investors should track whether the rebound broadens beyond Shanghai, since that determines whether it is a gateway story or a genuine national reopening.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "Shanghai has recorded a new high in foreign arrivals, according to Pinchain, underscoring the city's pull as China's most internationally connected gateway. Visa-free entry expansions and improved visitor services are central to the rebound."
+   }
+  },
+  {
+   "id": "recldYPhnwqcylRPq",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://www.traveldaily.cn/article/191103",
+    "Headline": "Trip.com's International Business Outpaces a Cautious Domestic Market",
+    "Read Time": "3 min",
+    "Time": "06:00",
+    "Date": "2026-12-03",
+    "Category": "Travel",
+    "Source EN": "TravelDaily",
+    "Slot": 9,
+    "Tag": "EARNINGS",
+    "Source ZH": "环球旅讯",
+    "Body": "Trip.com Group's third-quarter results showed its international business growing strongly, according to TravelDaily, with outbound and cross-border travel again outperforming the company's domestic operations.\n\nThe pattern is familiar. China's domestic travel market has recovered in volume but not in value, with consumers trading down to shorter trips, cheaper hotels and rail over air. International segments face no such ceiling: Chinese outbound demand remains below pre-pandemic levels on many routes, leaving room to grow, while Trip.com's overseas platforms — notably Skyscanner and the group's international booking brands — capture foreign travellers who never touch the Chinese market.\n\nThat mix has strategic value. International revenue is typically less exposed to domestic price wars and discounting, and it positions Trip.com as a global online travel player rather than a China proxy. The company has invested heavily in multilingual service, payment localisation and AI-driven trip planning to compete with Booking Holdings and Expedia in their home markets — an expensive but necessary push if it is to convert outbound Chinese demand into a genuinely international franchise.\n\nThe risks are equally clear. Airlines have been slow to restore China capacity, and geopolitics can chill bilateral travel flows quickly. A strong international quarter also flatters overall growth while masking softness at home. Watch the split between outbound and inbound volumes, take rates on international bookings and management's commentary on airline capacity for the coming quarters — those will show whether the international engine is durable or simply a recovery artefact.",
+    "Why It Matters": "Trip.com's international strength offers exposure to Chinese outbound demand without a pure domestic-consumption bet, which matters for investors wary of China's uneven consumer recovery. For global hoteliers and airlines, the numbers indicate where Chinese travel spending is heading and how quickly cross-border capacity should be restored.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "Trip.com Group reported strong growth in its international business in its third-quarter results, according to TravelDaily. Outbound and cross-border travel are doing the heavy lifting as domestic demand stays uneven."
+   }
+  },
+  {
+   "id": "recsddWD9n1kH9BWb",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://pandaily.com/huawei-harmonyos-collective-achievement-award-ceremony",
+    "Headline": "Huawei Says HarmonyOS Device Base Tops 103 Million",
+    "Read Time": "3 min",
+    "Time": "06:00",
+    "Date": "2026-12-03",
+    "Category": "Tech",
+    "Source EN": "Pandaily",
+    "Slot": 10,
+    "Tag": "MARKET MOVE",
+    "Source ZH": "Pandaily",
+    "Body": "Huawei held a collective achievement awards ceremony in Dongguan on December 2, honouring 61,987 employees and 9,356 outsourced R&D personnel, and said devices running HarmonyOS 5, 6 and 7 have exceeded 103 million, according to Pandaily. The scale of the internal recognition — and the inclusion of contract researchers — is as telling as the device figure.\n\nThe 103 million number covers only recent HarmonyOS generations, which matters because it measures adoption of HarmonyOS NEXT-era software rather than the legacy Android-compatible base. That is the migration Huawei most needs to prove: that its own kernel, app framework and ecosystem can hold users after the company lost access to Google services under U.S. restrictions. A nine-figure installed base gives developers a reason to build native HarmonyOS apps, and Huawei has pushed hard on that front with major Chinese internet companies.\n\nHonouring outsourced R&D staff publicly is unusual and points to how Huawei staffs its software push — blending core employees with contract engineering capacity at scale. It also serves a political purpose, projecting resilience and national technological self-reliance at a moment when export controls continue to constrain its access to advanced chips and tools.\n\nFor global business, the implication is a durable third mobile ecosystem concentrated in China. Handset makers, app developers and consumer brands planning China launches increasingly need HarmonyOS-native builds alongside iOS and Android. The open question is whether HarmonyOS travels outside China; so far adoption is overwhelmingly domestic, and that limits its challenge to Google and Apple globally even as it entrenches Huawei at home.",
+    "Why It Matters": "HarmonyOS has crossed the threshold where app developers and brands can no longer treat China as a two-platform market. Companies planning China launches should budget for native HarmonyOS development, and investors should watch the installed base as a proxy for Huawei's ability to sustain its consumer business despite U.S. sanctions.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "Huawei honoured nearly 62,000 employees and more than 9,300 outsourced R&D staff at a ceremony in Dongguan, according to Pandaily, and said devices running HarmonyOS 5, 6 and 7 have passed 103 million. The event signals confidence in its self-developed operating system."
+   }
+  }
+ ]
+}
