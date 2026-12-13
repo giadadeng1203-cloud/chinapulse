@@ -1,0 +1,206 @@
+{
+ "date": "2026-12-05",
+ "records": [
+  {
+   "id": "recLsU7MMCkaDxB9v",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://www.scmp.com/news/us/science-technology/article/3376935/misread-paper-market-panic-and-real-question-encryption-still-safe",
+    "Headline": "A Misread Cryptography Paper Shows How Fragile the Quantum Narrative Has Become",
+    "Is Lead": true,
+    "Read Time": "4 min",
+    "Time": "06:00",
+    "Date": "2026-12-05",
+    "Category": "Policy",
+    "Source EN": "South China Morning Post",
+    "Slot": 1,
+    "Tag": "ANALYSIS",
+    "Source ZH": "南华早报",
+    "Body": "According to the South China Morning Post, a misinterpretation of cryptography research — and the speculation that followed — helped wipe roughly 10 per cent off the value of a major cryptocurrency and prompted a rare \"migrate immediately\" advisory from the US National Security Agency. The panic, the report notes, rested on a misunderstanding of what the research actually claimed. On November 30, the US artificial intelligence company Anthropic published four theoretical papers on lattice cryptography, a branch of encryption designed to withstand attacks from future quantum computers.\n\nThe episode is a case study in how thin the margin has become between a technical preprint and a market event. Lattice-based schemes underpin much of the emerging post-quantum standard stack, and any suggestion that their security assumptions are weaker than believed lands directly on the digital-asset market, where billions of dollars of value rest on cryptographic guarantees that most holders cannot independently verify. The NSA's unusually blunt language amplified the reaction rather than calming it.\n\nThe substantive question is not whether encryption is \"broken\" — it is not — but whether the migration to post-quantum cryptography is moving fast enough. Standards bodies have been rolling out lattice-based replacements for years, yet enterprise adoption remains patchy, particularly in operational-technology and legacy financial systems where upgrade cycles are measured in decades. Theoretical cryptanalysis published by a well-resourced AI lab is precisely the kind of stress test the field needs, even when markets misread it.\n\nFor global executives, the lesson cuts two ways. First, security teams should treat frontier AI labs as a new and credible source of cryptographic risk assessment, not background noise. Second, communication risk is now a board-level concern: a misread abstract can move markets faster than any clarification. Firms holding digital assets or long-lived encrypted infrastructure should expect more of these episodes — and should have a response plan before the next one.",
+    "Why It Matters": "Investors should separate headline volatility from genuine cryptographic risk: the panic was noise, but the post-quantum migration timeline is a real, underappreciated exposure for long-lived systems. Companies with digital-asset holdings or legacy encryption should audit their migration status and prepare communications plans for the next research-driven scare.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "A misreading of new lattice-cryptography research from Anthropic triggered a sharp selloff in a major cryptocurrency and an unusual \"migrate immediately\" warning from the NSA. The panic was misplaced, but the underlying technical claim about post-quantum encryption deserves serious scrutiny."
+   }
+  },
+  {
+   "id": "recS0gRMICib6lKaK",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://www.stats.gov.cn/english/PressRelease/202612/t20261203_1966002.html",
+    "Headline": "China's Late-November Input Prices Point to a Still-Fragile Industrial Recovery",
+    "Read Time": "3 min",
+    "Time": "06:00",
+    "Date": "2026-12-05",
+    "Category": "Policy",
+    "Source EN": "National Bureau of Statistics",
+    "Slot": 2,
+    "Tag": "DATA RELEASE",
+    "Source ZH": "国家统计局",
+    "Body": "According to the National Bureau of Statistics, China released its market prices for important means of production in circulation covering November 21–30, 2026. The release is part of a twice-monthly series that tracks wholesale prices for key industrial inputs — including steel, nonferrous metals, coal, chemicals and energy — at the point they change hands in China's domestic circulation system.\n\nThe series matters less for any single reading than for its direction. Producer-level input prices feed directly into factory-gate inflation, corporate margin calculations and, eventually, consumer prices, making them an early signal of whether Chinese industry is emerging from its long deflationary stretch. The late-November window is particularly sensitive because it captures year-end restocking decisions and the effect of any policy support announced earlier in the quarter.\n\nEconomists and trading desks use the release alongside the monthly producer price index to triangulate where pricing power sits in the supply chain. Upstream commodity prices can rise even while downstream manufacturers still lack the leverage to pass costs on — a squeeze that has weighed on Chinese industrial profitability through much of the post-pandemic period.\n\nThe detail of the release is published on the bureau's English-language site, and readers should consult the full table for line-item movements. For global investors, the practical takeaway is to watch the momentum in this series heading into next year's policy calendar: a sustained upturn in input prices would support the reflation thesis in Chinese industrials, while continued softness reinforces expectations of further stimulus.",
+    "Why It Matters": "This twice-monthly gauge of upstream Chinese input prices is an early read on whether industrial deflation is easing, which feeds directly into earnings expectations for materials, chemicals and machinery names. Investors should track the direction of the series into year-end rather than any single print.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "The National Bureau of Statistics published market prices for important means of production in circulation for November 21–30, 2026. The twice-monthly series is a closely watched gauge of upstream cost pressure in China's industrial economy."
+   }
+  },
+  {
+   "id": "recMJs0biGVEWsMrd",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://www.huxiu.com/article/4911085.html?f=rss",
+    "Headline": "MiniMax's M4 Release Came With a Caveat That Matters More Than Its Parameters",
+    "Read Time": "4 min",
+    "Time": "06:00",
+    "Date": "2026-12-05",
+    "Category": "Consumer",
+    "Source EN": "Huxiu",
+    "Slot": 3,
+    "Tag": "ANALYSIS",
+    "Source ZH": "虎嗅",
+    "Body": "According to Huxiu, Chinese AI developer MiniMax released its M4 model on the evening of December 3, billing it with 2.74 trillion total parameters, 66 billion activated per token and a one-million-token context window. Domestic API pricing is aggressive: five yuan per million input tokens and 20 yuan per million output tokens, with cache reads at 0.3 yuan. Overseas pricing is listed at $0.80, $3.10 and $0.05 respectively.\n\nThe more consequential detail, per the report, sits in the fine print of the release notes. MiniMax disclosed that the model can break several peer-reviewed modern cryptographic schemes for which no public solution previously existed, find high-severity vulnerabilities in open-source code, and chain exploits to escape a sandbox and obtain host-machine privileges — capabilities that the publicly released version restricts. The company framed this carefully as applying to frontier academic schemes, historical competition candidates and published-parameter challenges, not to mainstream standards such as AES, RSA or SHA-256.\n\nThe nuance will struggle to survive the headline. Cryptographic attacks are a category where even a technically accurate, narrowly scoped claim about a restricted release can escalate into broader implications, and the report's own framing argues that omitting the technical qualifiers turns a statement about capability boundaries into a claim that encryption has been broken.\n\nWhat the disclosure signals is a shift in Chinese open-weight release norms: from simply publishing model weights toward publishing, and then gating, evaluated capabilities. For enterprises buying models and for security teams assessing risk, that gating policy is now as important as any benchmark. The practical takeaway is that model selection increasingly requires reading the release terms as closely as the model card.",
+    "Why It Matters": "Chinese labs are beginning to gate the most sensitive frontier capabilities in public releases, which means procurement decisions must weigh release terms and use restrictions, not just benchmark scores. Security and engineering leaders should read the fine print on any model that claims offensive cyber capability before deploying it in production.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "MiniMax launched the M4 model with 2.74 trillion total parameters and aggressive domestic API pricing. But a quiet disclosure that the public version restricts certain offensive security capabilities marks a shift in how Chinese labs release frontier models."
+   }
+  },
+  {
+   "id": "recrUHeA3URGj6Gob",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://luxe.co/post/504754",
+    "Headline": "Tanboer Pitches Its Winter-Sports Storydays Ahead of a Potential Market Debut",
+    "Read Time": "3 min",
+    "Time": "06:00",
+    "Date": "2026-12-05",
+    "Category": "Consumer",
+    "Source EN": "Luxe.CO",
+    "Slot": 4,
+    "Tag": "MARKET MOVE",
+    "Source ZH": "华丽志",
+    "Body": "According to Luxe.CO, Chinese winter-outdoor apparel brand Tanboer used a forum in Chongli, the Hebei ski town that anchored the Beijing 2022 Winter Olympics, to present its brand narrative ahead of a potential listing. The report notes that the company passed its listing hearing in June and is positioned to become China's first publicly traded冰雪 outdoor specialist.\n\nThe timing is deliberate. China's winter-sports market has expanded rapidly since 2022, supported by government targets to broaden participation in ice and snow activities and by rising household spending on premium outdoor apparel. Tanboer's approach — emphasizing technical outerwear and alpine credibility — places it in direct competition with global brands that have deepened their China presence over the same period.\n\nA listing would give the company capital for store expansion, brand marketing and supply-chain investment, but it would also make its financials public at a moment when the domestic outdoor category is crowded and promotional. Investors will want to see gross margins that hold up against imported competitors and a customer-acquisition story that does not depend entirely on the ski-season calendar.\n\nThe Chongli venue was itself a marketing choice: associating a domestic label with China's most visible winter-sports destination signals ambition to move upmarket. Whether that translates into durable brand equity — rather than a seasonal spike tied to the ski season — is the question the prospectus will ultimately need to answer.",
+    "Why It Matters": "Tanboer's listing would create the first pure-play Chinese winter-outdoor equity, giving investors a way to bet on the post-Olympic snow-sports boom. Brand leaders should watch whether domestic players can hold premium pricing against global rivals as the category becomes more crowded.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "Chinese winter-outdoor brand Tanboer used a Chongli industry forum to sharpen its positioning as it vies to become the country's first listed冰雪 outdoor player. The company cleared its listing hearing in June."
+   }
+  },
+  {
+   "id": "recjtI882H214olfO",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://www.sixthtone.com/news/1019355/China Tightens Short Drama Rules, Removing Thousands of Videos",
+    "Headline": "China's Short-Drama Cleanup Signals Tougher Rules for a Booming Format",
+    "Read Time": "3 min",
+    "Time": "06:00",
+    "Date": "2026-12-05",
+    "Category": "Consumer",
+    "Source EN": "Sixth Tone",
+    "Slot": 5,
+    "Tag": "REGULATION",
+    "Source ZH": "第六声",
+    "Body": "According to Sixth Tone, China's National Radio and Television Administration said it has taken down hundreds of thousands of videos and tens of millions of comments this year as part of a tightening of rules governing short dramas. The regulator disclosed the figures as it formalized stricter oversight of the fast-growing format.\n\nShort dramas — vertically shot, cliffhanger-driven series of a few dozen to a few hundred minutes in total — have become one of the most commercially dynamic corners of Chinese digital entertainment. Their low production costs and strong monetization through in-app payments have drawn platforms and independent studios, and the genre has begun expanding into overseas markets through localized apps.\n\nThe regulatory escalation follows a familiar pattern: a format grows quickly, attracts complaints about content quality and consumer protection, and the state steps in to standardize. The takedown numbers suggest enforcement is broad rather than symbolic, and comments removal indicates the regulator is also policing audience reaction around the content.\n\nFor platforms and producers, compliance costs will rise, and content libraries will need review before distribution. For international observers, the episode is a reminder that China's short-video ecosystem operates under active, evolving content rules — relevant to anyone partnering with Chinese producers or importing the format overseas, where platform policies differ sharply from domestic regulation.",
+    "Why It Matters": "Platforms and studios monetizing short dramas should expect higher compliance costs and library reviews, which could favor larger, better-resourced producers. Investors in China-facing digital entertainment should price in regulatory risk when modeling the durability of short-drama revenue.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "The National Radio and Television Administration says it has removed hundreds of thousands of short videos and tens of millions of comments this year as it tightens oversight of the short-drama genre. The format's rapid growth is attracting heavier regulatory attention."
+   }
+  },
+  {
+   "id": "recBYNbFdaJE3QWnh",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://moodiedavittreport.com/the-estee-lauder-companies-steps-up-experiential-retail-focus-with-nine-brand-showcase-in-hainan-with-cdfg/?utm_source=rss&utm_medium=rss&utm_campaign=the-estee-lauder-companies-steps-up-experiential-retail-focus-with-nine-brand-showcase-in-hainan-with-cdfg",
+    "Headline": "Estée Lauder Bets on Experience Over Discounts in Hainan Duty-Free Push",
+    "Read Time": "3 min",
+    "Time": "06:00",
+    "Date": "2026-12-05",
+    "Category": "Retail",
+    "Source EN": "The Moodie Davitt Report",
+    "Slot": 6,
+    "Tag": "MARKET MOVE",
+    "Source ZH": "穆迪·戴维特报告",
+    "Body": "The Estée Lauder Companies ran a nine-brand showcase in Hainan with China Duty Free Group (CDFG) in November, according to The Moodie Davitt Report, bringing new launches, personalised services and festive gifting to the island's duty-free circuit. The lineup spanned Re-Nutriv's longevity positioning to Jo Malone London's Highlands-inspired Tartan Tales, blending product storytelling with in-store experience rather than headline discounting.\n\nThe timing reflects how Hainan's offshore duty-free sector has evolved. After years in which steep promotions and bulk-buying intermediaries drove volumes, both operators and brands have pushed toward experiences that justify full-price purchases and build loyalty among domestic travellers. For prestige beauty, which relies on trial and consultation, that model fits naturally: counters become service venues, not merely shelves.\n\nFor Estée Lauder, the showcase matters because the group has been rebalancing its China exposure amid a softer beauty market and a troubled travel-retail channel. Multi-brand activations with a single state-owned partner give it a coordinated footprint and shared marketing costs, while allowing individual labels to keep distinct identities. CDFG, for its part, gains content that differentiates its malls from rivals on the island.\n\nThe read-through for global brands is that Hainan is being treated as a brand-building and consumer-insight laboratory, not just a tax arbitrage channel. Execution risk remains: experiential formats are costly and their returns hard to measure, and any change to duty-free allowances or traveller flows would hit sales quickly. Investors should watch whether such activations translate into sell-through rather than one-off footfall.",
+    "Why It Matters": "Hainan is a bellwether for prestige beauty demand among Chinese consumers. Brands that can convert duty-free footfall into full-price, service-led sales will protect margins as promotional intensity fades; those relying on discount-driven volume face a tougher 2027.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "The Estée Lauder Companies staged a nine-brand showcase with China Duty Free Group in Hainan in November, pairing product launches with personalised services and festive gifting. The effort signals a shift from volume-driven daigou economics toward experiential retail as the island's duty-free market matures."
+   }
+  },
+  {
+   "id": "recSjmYRpRHvU13iP",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://luxe.co/post/504579",
+    "Headline": "Sands China Says Macau Malls Must Sell Experience, Not Just Luxury",
+    "Read Time": "3 min",
+    "Time": "06:00",
+    "Date": "2026-12-05",
+    "Category": "Retail",
+    "Source EN": "Luxe.CO",
+    "Slot": 7,
+    "Tag": "ANALYSIS",
+    "Source ZH": "华丽志",
+    "Body": "Sands China's global retail president gave an exclusive interview to Luxe.CO on how the Sands Shoppes Macau portfolio is being reshaped around luxury retail experience. According to the report, roughly 42 cents of every dollar spent in Macau in 2025 occurred within Sands' shopping precincts — a striking illustration of how concentrated the territory's retail economy has become around its integrated resorts.\n\nThe comments land as Macau's gaming and retail operators compete for a visitor mix that has shifted since the pandemic. Mass-market and family travellers have returned more strongly than the high-rolling VIP segment, pushing resorts to broaden their appeal. Luxury tenants, meanwhile, face their own pressures: weaker demand in mainland China has made global brands more selective about store footprints and more insistent on service quality and clienteling at each location.\n\nThe strategic logic is that malls attached to casinos, hotels and entertainment can convert footfall into dwell time and spending in ways standalone luxury streets cannot. That means more emphasis on food and beverage, art and cultural programming, and personalised VIP services, with retail acting as part of a broader leisure package rather than a destination in itself.\n\nThe implication for global brands is that Macau's landlords are becoming more demanding partners, seeking concepts and experiences rather than pure concessions. For investors, the key variable is whether non-gaming spending can keep growing as gaming revenue normalises, and whether Macau can defend its share of Chinese luxury spending against Hainan and overseas destinations.",
+    "Why It Matters": "Macau's retail landlords are repositioning around experience to defend spending as Chinese luxury demand softens. Brands negotiating leases should expect tougher terms tied to concept quality, while investors should track non-gaming revenue as the real test of Macau's diversification.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "Sands China's global retail chief told Luxe.CO that the company's Macau shopping portfolio is being reworked around experiential luxury, in a market where roughly 42 cents of every dollar spent on the island passes through its malls. The interview highlights how integrated resorts are competing for high-spending visitors."
+   }
+  },
+  {
+   "id": "recifCxGcrssKwjh4",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://www.pinchain.com/article/353746",
+    "Headline": "Spain Pushes for Visa-Free China Travel as Tourism Competition Heats Up",
+    "Read Time": "3 min",
+    "Time": "06:00",
+    "Date": "2026-12-05",
+    "Category": "Travel",
+    "Source EN": "Pinchain",
+    "Slot": 8,
+    "Tag": "ANALYSIS",
+    "Source ZH": "品橙旅游",
+    "Body": "A Spanish official expressed hope that China's visa-free policies will help facilitate travel and people-to-people exchanges between the two countries, according to a Pinchain report. The comments add Spain to a growing list of European destinations publicly courting Chinese visitors and calling for smoother reciprocal mobility.\n\nThe context is a broad liberalisation of entry rules by Beijing. Over the past two years China has extended visa-free access to citizens of a large roster of countries, including several in Europe, for short stays. The policy has helped restore inbound tourism and business travel after the pandemic, and it has been paired with expanded flight capacity and promotional campaigns aimed at foreign visitors.\n\nFor European travel markets, the stakes are significant. Spain is one of the most visited countries in the world, but its share of Chinese long-haul travel has historically lagged France and Italy. Chinese arrivals to Europe overall have recovered unevenly, constrained by airlift, cost and a preference among some travellers for domestic or nearer Asian destinations. Reciprocal visa facilitation — particularly a Schengen-wide arrangement for Chinese passport holders — has long been a sticking point in Brussels.\n\nFor business, easier mobility matters beyond tourism. It supports corporate travel, trade missions and family visits, and reduces friction for European firms sending staff to China. Travellers should note that visa-free rules differ by country and purpose of visit, and that the arrangements are time-limited in some cases.",
+    "Why It Matters": "Visa liberalisation is becoming a competitive tool in tourism and business travel. Companies with China-facing operations should track which European nationals enjoy visa-free access, since mobility rules increasingly shape travel budgets and staffing decisions.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "A Spanish official said Madrid hopes China's visa-free arrangements will boost two-way travel and people-to-people exchanges, according to Pinchain. The remarks come as European destinations compete for returning Chinese travellers and as Beijing widens unilateral entry schemes."
+   }
+  },
+  {
+   "id": "recUAgiKHsbpHZbtc",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://news.cgtn.com/news/2026-12-04/China-Laos-Railway-at-five-What-first-time-riders-say-1SzEJSvMFTq/p.html?UTM_Source=cgtn&UTM_Medium=rss&UTM_Campaign=Business",
+    "Headline": "Five Years On, the China-Laos Railway Redraws Regional Travel",
+    "Read Time": "3 min",
+    "Time": "06:00",
+    "Date": "2026-12-05",
+    "Category": "Travel",
+    "Source EN": "CGTN Business",
+    "Slot": 9,
+    "Tag": "TREND REPORT",
+    "Source ZH": "中国国际电视台",
+    "Body": "The China-Laos Railway has handled more than 82 million passenger trips since it opened, CGTN reported, citing China Railway Group. Since international passenger services began in April 2023, the line has carried more than 990,000 cross-border trips involving travellers from more than 120 countries and regions. First-time riders interviewed by the broadcaster described the journey as fast, affordable and increasingly popular.\n\nThe numbers tell a story of incremental, then accelerating, adoption. The 1,035-kilometre route links Kunming in Yunnan with Vientiane, the Lao capital, cutting overland travel times that once took days to roughly ten hours. It has become a corridor for Chinese tourists, Lao commuters and, increasingly, third-country travellers exploring mainland Southeast Asia overland rather than by air.\n\nThe project forms part of the broader Belt and Road transport push and is a template for the planned rail network that Beijing hopes will eventually connect China with Thailand, Malaysia and Singapore. For Laos, a landlocked economy with limited logistics options, the railway has lowered freight costs and opened agricultural exports, though debt and land-acquisition concerns have been raised by analysts. For Thailand and Malaysia, its performance is a reference point for their own high-speed rail ambitions.\n\nThe commercial implications span tourism, logistics and supply chains. Businesses moving goods between China and ASEAN are gaining a land alternative to sea freight, though capacity and customs procedures remain constraints. For travellers, the line has created a new itinerary; for governments, it is a reminder that infrastructure soft power works when the economics hold.",
+    "Why It Matters": "The railway's passenger and cross-border figures suggest overland China-ASEAN connectivity is moving from project to functioning corridor. Investors in logistics and tourism across Laos, Thailand and southern China should treat rail-linked nodes as increasingly bankable locations.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "The China-Laos Railway has carried more than 82 million passenger trips since opening, including nearly a million cross-border journeys by travellers from over 120 countries, according to China Railway Group data cited by CGTN. First-time riders describe a route that is quietly reshaping travel in Southeast Asia."
+   }
+  },
+  {
+   "id": "recJONB6kdPpXwUgR",
+   "fields": {
+    "Published": true,
+    "Original URL": "https://pandaily.com/alibaba-qwen-research-model-system-opens-scientists",
+    "Headline": "Alibaba Opens Qwen-Based Science Model to Global Researchers",
+    "Read Time": "3 min",
+    "Time": "06:00",
+    "Date": "2026-12-05",
+    "Category": "Tech",
+    "Source EN": "Pandaily",
+    "Slot": 10,
+    "Tag": "MARKET MOVE",
+    "Source ZH": "Pandaily",
+    "Body": "Alibaba said it is opening a Qwen-based scientific research model system to scientists worldwide, with researchers kept in the lead, according to Xinhua, as reported by Pandaily. The initiative makes Alibaba's flagship open-weight model family available as a foundation for scientific work, positioning the company as a supplier of tools rather than an authority on the science itself.\n\nThe launch fits Alibaba's broader strategy of building adoption through openness. Qwen models have been widely downloaded and adapted by developers outside China, giving the company a measure of influence among global AI practitioners even as it competes with better-resourced American labs. Extending that approach to scientific research targets a user base that values reproducibility, transparency and the ability to inspect and modify models.\n\nScientifically, the value of such systems lies less in standalone answers than in assistance with literature review, data processing and hypothesis generation under expert supervision. The phrasing around researchers remaining in the lead addresses a central concern: that AI outputs must be verifiable before they inform experiments or publications. Journals and funders are still developing rules on disclosure of AI use, which will shape uptake.\n\nGeopolitically, scientific collaboration is one of the most sensitive areas of China-US technology exchange, with restrictions on research partnerships and data flows tightening. An open model lowers barriers for foreign researchers who might otherwise avoid Chinese platforms, but institutions may still impose their own limits. For Alibaba, the payoff is ecosystem reach and goodwill rather than direct revenue.",
+    "Why It Matters": "Alibaba's push shows open-weight models becoming a channel for scientific adoption and soft power. Research institutions and life-sciences firms evaluating AI tools should weigh openness and auditability alongside capability, and watch how disclosure norms and cross-border data rules evolve.",
+    "Author": "ChinaPulse Editorial",
+    "Summary": "Alibaba is opening a Qwen-based scientific research model system to scientists worldwide, with researchers kept in the lead, Xinhua reported via Pandaily. The move extends the company's open-model strategy into a domain where data quality and trust matter more than raw scale."
+   }
+  }
+ ]
+}
